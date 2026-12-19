@@ -4,30 +4,31 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>RIFO MARKET</title>
+<title>ريفو ماركت | RIFO MARKET</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff8fb;color:#211820;font-family:Arial,sans-serif}
-header{background:#191319;color:white;text-align:center;padding:25px 12px;border-bottom:4px solid #bd9b62}
-header h1{letter-spacing:3px;margin:0;color:#e9c994;font-size:30px}
-header p{margin:8px 0 0;color:#f7dce9}
-nav{display:flex;justify-content:center;gap:18px;padding:13px;background:#f3e2eb;flex-wrap:wrap}
-nav a{color:#211820;text-decoration:none;font-weight:bold}
-.hero{text-align:center;padding:35px 15px;background:linear-gradient(120deg,#f4dce8,#fff8fb)}
-.hero h2{font-size:27px;margin:0 0 10px}
-.hero p{color:#6d5663}
-input{width:90%;max-width:500px;padding:14px;border:1px solid #d8bdca;border-radius:25px;font-size:16px;margin:15px auto;display:block}
-.categories{display:flex;gap:8px;overflow-x:auto;padding:12px}
-.categories button{white-space:nowrap;border:0;background:#211820;color:white;padding:11px 16px;border-radius:22px}
-.categories button.active{background:#bd9b62;color:#211820}
-#products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;padding:12px}
-.card{background:white;border:1px solid #f0dce6;border-radius:13px;overflow:hidden;text-align:center;padding-bottom:13px}
-.card img{width:100%;height:155px;object-fit:contain;background:#fff}
+body{margin:0;background:#fff8fb;color:#241923;font-family:Arial,sans-serif}
+header{background:#1b151b;color:white;text-align:center;padding:28px 10px;border-bottom:4px solid #c4a16b}
+header h1{color:#e8c99b;letter-spacing:3px;margin:0;font-size:30px}
+header p{color:#f4dce8}
+nav{background:#f2e1e9;padding:14px;text-align:center}
+nav a{color:#241923;text-decoration:none;margin:0 12px;font-weight:bold}
+.hero{text-align:center;padding:35px 15px;background:linear-gradient(120deg,#f1dce7,#fff9fc)}
+.hero h2{font-size:25px}
+.hero p{color:#735c6a}
+input{display:block;width:90%;max-width:500px;margin:18px auto;padding:14px;border:1px solid #d9baca;border-radius:25px;font-size:16px;text-align:right}
+.categories{display:flex;gap:8px;overflow-x:auto;padding:13px}
+.categories button{white-space:nowrap;border:0;background:#241923;color:white;padding:11px 15px;border-radius:22px}
+.categories button.active{background:#c4a16b;color:#211820}
+#products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px}
+.card{background:white;border:1px solid #eedce5;border-radius:13px;overflow:hidden;text-align:center;padding-bottom:14px}
+.photo{height:155px;background:#f8edf2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.photo img{width:100%;height:100%;object-fit:contain}
 .card h3{font-size:14px;min-height:38px;padding:0 5px}
 .price{font-size:19px;font-weight:bold;color:#171217}
 .card a{display:inline-block;background:#211820;color:white;padding:9px 13px;border-radius:20px;text-decoration:none;font-size:13px}
-footer{text-align:center;background:#191319;color:white;padding:25px;margin-top:25px}
-footer strong{color:#e9c994}
+footer{margin-top:25px;background:#1b151b;color:white;text-align:center;padding:25px}
+footer strong{color:#e8c99b}
 @media(min-width:700px){#products{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
@@ -41,13 +42,13 @@ footer strong{color:#e9c994}
 <nav>
 <a href="#home">الرئيسية</a>
 <a href="#products">المنتجات</a>
-<a href="#contact">تواصلي معنا</a>
+<a href="#contact">اتصلي بنا</a>
 </nav>
 
 <section class="hero" id="home">
-<h2>مرحبا بكم في RIFO MARKET</h2>
+<h2>مرحبا بكم في ريفو ماركت</h2>
 <p>منتجات مختارة من إسبانيا إلى المغرب</p>
-<input id="search" placeholder="قلبي على المنتج اللي بغيتي..." oninput="render()">
+<input id="search" placeholder="ابحثي عن المنتج..." oninput="render()">
 </section>
 
 <div class="categories" id="categories"></div>
@@ -56,44 +57,41 @@ footer strong{color:#e9c994}
 <footer id="contact">
 <strong>RIFO MARKET</strong>
 <p>للطلب والاستفسار تواصلي معنا عبر واتساب</p>
-<a style="color:#e9c994" href="https://wa.me/212688974100">اطلبي عبر WhatsApp</a>
+<a style="color:#e8c99b" href="https://wa.me/212688974100">اطلبي عبر واتساب</a>
 <p>شكراً على ثقتكم بنا ❤️</p>
 </footer>
 
 <script>
 const groups=[
-["كريمات وترطيب",[
-"كريم مرطب للوجه Deliplus","سيروم حمض الهيالورونيك","كريم الألوفيرا","كريم اليدين بالألوفيرا","كريم الليل","كريم النهار","كريم محيط العين","كريم الجسم المغذي","لوشن الجسم","كريم القدمين","كريم مرطب للبشرة الجافة","كريم للبشرة الدهنية","سيروم فيتامين C","ماسك الوجه","كريم إصلاح البشرة"]],
+["الكريمات والترطيب",[
+"كريم مرطب للوجه","سيروم حمض الهيالورونيك","كريم الألوفيرا","كريم اليدين","كريم الليل","كريم النهار","كريم محيط العين","كريم الجسم المغذي","لوشن الجسم","كريم القدمين","كريم للبشرة الجافة","كريم للبشرة الدهنية","سيروم فيتامين سي","قناع الوجه","كريم إصلاح البشرة"]],
 ["مزيلات العرق",[
-"مزيل عرق رول أون بالصبار","مزيل عرق رول أون بالشوفان","مزيل عرق Invisible","مزيل عرق للرجال","مزيل عرق Lactovit","مزيل عرق Sanex","مزيل عرق Dove","مزيل عرق Nivea","مزيل عرق بخاخ","مزيل عرق للبشرة الحساسة","مزيل عرق منعش","مزيل عرق بدون رائحة","مزيل عرق مضاد للتعرق","مزيل عرق Fresh","مزيل عرق حماية طويلة"]],
+"مزيل عرق بالصبار","مزيل عرق بالشوفان","مزيل عرق للحماية","مزيل عرق للرجال","مزيل عرق لطيف","مزيل عرق للبشرة الحساسة","مزيل عرق منعش","مزيل عرق بدون رائحة","مزيل عرق بخاخ","مزيل عرق رول أون","مزيل عرق حماية طويلة","مزيل عرق يومي","مزيل عرق منعش للجسم","مزيل عرق مضاد للتعرق","مزيل عرق ناعم"]],
 ["المكياج",[
-"كريم أساس Matte Deliplus","كريم أساس Hydra","كونسيلر Deliplus","بودرة مضغوطة","بودرة شفافة","ماسكارا سوداء","ماسكارا Burgundy","أحمر شفاه Nude","أحمر شفاه وردي","ملمع شفاه","باليت ظلال العيون","بلاشر وردي","هايلايتر","قلم تحديد العيون","برايمر مات"]],
+"كريم أساس مطفي","كريم أساس مرطب","خافي العيوب","بودرة مضغوطة","بودرة شفافة","ماسكارا سوداء","ماسكارا بنية","أحمر شفاه بلون طبيعي","أحمر شفاه وردي","ملمع الشفاه","ظلال العيون","أحمر الخدود","مضيء الوجه","قلم تحديد العيون","قاعدة المكياج"]],
 ["الحماية من الشمس",[
-"كريم واقي الشمس SPF 50","واقي الشمس للوجه","واقي الشمس للجسم","واقي الشمس للأطفال","واقي الشمس SPF 30","واقي الشمس للبشرة الحساسة","واقي الشمس الملون","كريم بعد الشمس","بخاخ واقي الشمس","واقي الشمس مقاوم للماء","واقي الشمس للوجه SPF 50","واقي الشمس SPF 20","حليب واقي الشمس","واقي الشمس الشفاف","بلسم الشفاه SPF"]],
+"واقي الشمس بعامل 50","واقي الشمس للوجه","واقي الشمس للجسم","واقي الشمس للأطفال","واقي الشمس بعامل 30","واقي الشمس للبشرة الحساسة","واقي الشمس الملون","كريم بعد الشمس","بخاخ واقي الشمس","واقي الشمس المقاوم للماء","واقي الشمس الشفاف","حليب واقي الشمس","واقي الشمس اليومي","واقي الشمس بعامل 20","بلسم الشفاه الواقي"]],
 ["العطور",[
-"عطر نسائي Deliplus","عطر رجالي Deliplus","بودي ميست فانيلا","بودي ميست أماتيستا","بودي ميست بيستاش","بودي ميست خوخ","ماء كولونيا Citrus","عطر منعش","عطر زهري","عطر فانيلا","عطر شرقي","عطر يومي نسائي","عطر يومي رجالي","بخاخ الجسم","ماء معطر للجسم"]],
-["جل الاستحمام",[
-"جل الاستحمام Frutal","جل الاستحمام Frescor","جل الاستحمام بالصبار","جل الاستحمام بالفانيلا","جل الاستحمام للأطفال","جل الاستحمام Lactovit","جل الاستحمام Nivea","جل الاستحمام بزبدة الشيا","جل الاستحمام للبشرة الحساسة","جل حميمي Deliplus","جل حميمي مرطب","صابون سائل لليدين","مقشر الجسم","زيت الجسم باللوز","إسفنجة الاستحمام"]],
+"عطر نسائي","عطر رجالي","رذاذ الجسم بالفانيلا","رذاذ الجسم بالزهور","رذاذ الجسم بالفواكه","رذاذ الجسم بالخوخ","ماء كولونيا منعش","عطر زهري","عطر بالفانيلا","عطر شرقي","عطر يومي نسائي","عطر يومي رجالي","عطر ناعم","عطر منعش","ماء معطر للجسم"]],
+["الاستحمام",[
+"جل الاستحمام بالفواكه","جل الاستحمام المنعش","جل الاستحمام بالصبار","جل الاستحمام بالفانيلا","جل استحمام الأطفال","جل الاستحمام المغذي","جل الاستحمام اللطيف","جل الاستحمام بزبدة الشيا","جل للبشرة الحساسة","غسول النظافة الحميمة","غسول حميمي مرطب","صابون سائل لليدين","مقشر الجسم","زيت الجسم باللوز","إسفنجة الاستحمام"]],
 ["العناية بالشعر",[
-"شامبو حماية ولمعان","شامبو Extra Suave","شامبو Argan Oil","شامبو Detox","شامبو ضد التساقط","شامبو Color Protect","شامبو Curl Perfect","شامبو Repair Nutrition","شامبو Dermo Sensitive","شامبو Hydra","شامبو Plex Repair","شامبو للأطفال","بلسم الشعر","ماسك الشعر","زيت الشعر"]],
+"شامبو الحماية واللمعان","شامبو ناعم","شامبو بزيت الأرغان","شامبو التنظيف العميق","شامبو ضد التساقط","شامبو حماية اللون","شامبو للشعر المجعد","شامبو إصلاح الشعر","شامبو للبشرة الحساسة","شامبو مرطب","شامبو إصلاح مكثف","شامبو الأطفال","بلسم الشعر","قناع الشعر","زيت الشعر"]],
 ["العناية الحميمة",[
-"جل النظافة الحميمة","جل حميمي مرطب","مناديل النظافة الحميمة","فوط صحية","فوط يومية","فوط قطنية","مناديل نسائية","غسول لطيف","كريم ترطيب حميمي","فوط ليلية","فوط بأجنحة","فوط بدون أجنحة","مناديل منعشة","منتج عناية يومية","فوط قطنية ناعمة"]],
+"غسول النظافة الحميمة","غسول حميمي مرطب","مناديل النظافة الحميمة","فوط صحية","فوط يومية","فوط قطنية","مناديل نسائية","غسول لطيف","فوط ليلية","فوط بأجنحة","فوط بدون أجنحة","مناديل منعشة","فوط قطنية ناعمة","فوط صحية يومية","منتج عناية يومية"]],
 ["منتجات الأطفال",[
-"شامبو الأطفال 3 في 1","جل استحمام الأطفال","كريم مرطب للأطفال","مناديل الأطفال","كريم تغيير الحفاض","زيت الأطفال","شامبو لطيف للأطفال","صابون الأطفال","لوشن الأطفال","كريم حماية البشرة","مناديل مبللة","كريم الوجه للأطفال","جل استحمام لطيف","حليب الجسم للأطفال","شامبو يومي للأطفال"]],
+"شامبو الأطفال","جل استحمام الأطفال","كريم مرطب للأطفال","مناديل الأطفال","كريم تغيير الحفاض","زيت الأطفال","شامبو لطيف للأطفال","صابون الأطفال","لوشن الأطفال","كريم حماية البشرة","مناديل مبللة","كريم الوجه للأطفال","جل استحمام لطيف","حليب الجسم للأطفال","شامبو يومي للأطفال"]],
 ["العناية والإكسسوارات",[
-"فرشاة الشعر","مشط الشعر","إسفنجة المكياج","فرش المكياج","مزيل المكياج","غسول الوجه","تونر الوجه","ماء ميسيلار","مقشر الوجه","بلسم الشفاه","كريم اليدين","مبرد الأظافر","طلاء الأظافر","فرشاة الأسنان","معجون الأسنان"]]
+"فرشاة الشعر","مشط الشعر","إسفنجة المكياج","فرش المكياج","مزيل المكياج","غسول الوجه","ماء تنظيف الوجه","مقشر الوجه","بلسم الشفاه","كريم اليدين","مبرد الأظافر","طلاء الأظافر","فرشاة الأسنان","معجون الأسنان","منشفة الوجه"]]
 ];
 
-let active="الكل";
 let products=[];
-groups.forEach((g,gi)=>{
-g[1].forEach((name,i)=>{
-let estimated=(0.90+(gi*0.22)+(i%5)*0.18);
-let price=Math.ceil(estimated*11+20);
+groups.forEach((g,gi)=>g[1].forEach((name,i)=>{
+let price=Math.ceil((0.90+gi*0.22+(i%5)*0.18)*11+20);
 products.push({name,category:g[0],price});
-});
-});
+}));
 
+let active="الكل";
 function renderCategories(){
 let el=document.getElementById("categories");
 el.innerHTML="";
@@ -105,21 +103,18 @@ b.onclick=()=>{active=cat;renderCategories();render()};
 el.appendChild(b);
 });
 }
-
 function render(){
-let q=document.getElementById("search").value.trim().toLowerCase();
-let list=products.filter(p=>
-(active==="الكل"||p.category===active)&&
-p.name.toLowerCase().includes(q)
-);
+let q=document.getElementById("search").value.trim();
+let list=products.filter(p=>(active==="الكل"||p.category===active)&&p.name.includes(q));
 document.getElementById("products").innerHTML=list.map(p=>{
-let image="https://tse1.mm.bing.net/th?q="+encodeURIComponent(p.name+" Mercadona Deliplus producto");
-let message=encodeURIComponent("سلام، بغيت نطلب: "+p.name+" بثمن "+p.price+" DH");
+let message=encodeURIComponent("السلام عليكم، أريد طلب "+p.name+" بثمن "+p.price+" درهم");
 return `<article class="card">
-<img src="${image}" alt="${p.name}" loading="lazy" onerror="this.style.display='none'">
+<div class="photo">
+<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400" alt="صورة توضيحية للمنتج" loading="lazy">
+</div>
 <h3>${p.name}</h3>
-<p class="price">${p.price} DH</p>
-<a href="https://wa.me/212688974100?text=${message}">طلبي الآن</a>
+<p class="price">${p.price} درهم</p>
+<a href="https://wa.me/212688974100?text=${message}">اطلبي الآن</a>
 </article>`;
 }).join("");
 }
@@ -128,4 +123,3 @@ render();
 </script>
 </body>
 </html>
-
