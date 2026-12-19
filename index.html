@@ -3,37 +3,36 @@
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ريفو ماركت | RIFO MARKET</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RIFO MARKET</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:#fff8fb;color:#241923;font-family:Arial,sans-serif}
-header{background:#1b151b;color:white;text-align:center;padding:28px 10px;border-bottom:4px solid #c4a16b}
-header h1{color:#e8c99b;letter-spacing:3px;margin:0;font-size:30px}
-header p{color:#f4dce8}
-nav{background:#f2e1e9;padding:14px;text-align:center}
-nav a{color:#241923;text-decoration:none;margin:0 12px;font-weight:bold}
-.hero{text-align:center;padding:35px 15px;background:linear-gradient(120deg,#f1dce7,#fff9fc)}
+body{margin:0;background:#fff8fb;color:#211820;font-family:Arial,sans-serif}
+header{background:#191319;color:white;text-align:center;padding:26px 10px;border-bottom:4px solid #c5a16b}
+header h1{margin:0;color:#e9c99a;font-size:31px;letter-spacing:3px;direction:ltr}
+header p{color:#f5dce8}
+nav{background:#f3e1e9;padding:14px;text-align:center}
+nav a{color:#211820;text-decoration:none;margin:0 12px;font-weight:bold}
+.hero{text-align:center;padding:30px 12px;background:linear-gradient(120deg,#f2dce8,#fff8fb)}
 .hero h2{font-size:25px}
-.hero p{color:#735c6a}
-input{display:block;width:90%;max-width:500px;margin:18px auto;padding:14px;border:1px solid #d9baca;border-radius:25px;font-size:16px;text-align:right}
-.categories{display:flex;gap:8px;overflow-x:auto;padding:13px}
-.categories button{white-space:nowrap;border:0;background:#241923;color:white;padding:11px 15px;border-radius:22px}
-.categories button.active{background:#c4a16b;color:#211820}
+input{display:block;width:90%;max-width:500px;margin:18px auto;padding:14px;border:1px solid #d8bdca;border-radius:25px;font-size:16px;text-align:right}
+.categories{display:flex;gap:8px;overflow-x:auto;padding:12px}
+.categories button{white-space:nowrap;border:0;background:#211820;color:white;padding:11px 15px;border-radius:22px}
+.categories button.active{background:#c5a16b;color:#211820}
 #products{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:12px}
-.card{background:white;border:1px solid #eedce5;border-radius:13px;overflow:hidden;text-align:center;padding-bottom:14px}
-.photo{height:155px;background:#f8edf2;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.card{background:white;border:1px solid #eedce5;border-radius:13px;overflow:hidden;text-align:center;padding-bottom:13px}
+.photo{height:155px;background:#f8edf2;display:flex;align-items:center;justify-content:center}
 .photo img{width:100%;height:100%;object-fit:contain}
 .card h3{font-size:14px;min-height:38px;padding:0 5px}
 .price{font-size:19px;font-weight:bold;color:#171217}
 .card a{display:inline-block;background:#211820;color:white;padding:9px 13px;border-radius:20px;text-decoration:none;font-size:13px}
-footer{margin-top:25px;background:#1b151b;color:white;text-align:center;padding:25px}
-footer strong{color:#e8c99b}
+footer{margin-top:25px;background:#191319;color:white;text-align:center;padding:25px}
+footer strong{color:#e9c99a;direction:ltr;display:block}
+footer a{color:#e9c99a}
 @media(min-width:700px){#products{grid-template-columns:repeat(4,1fr)}}
 </style>
 </head>
 <body>
-
 <header>
 <h1>RIFO MARKET</h1>
 <p>الجمال والأناقة حتى لباب دارك</p>
@@ -46,9 +45,9 @@ footer strong{color:#e8c99b}
 </nav>
 
 <section class="hero" id="home">
-<h2>مرحبا بكم في ريفو ماركت</h2>
-<p>منتجات مختارة من إسبانيا إلى المغرب</p>
-<input id="search" placeholder="ابحثي عن المنتج..." oninput="render()">
+<h2>مرحبا بكم في متجرنا</h2>
+<p>منتجات مختارة بعناية من إسبانيا إلى المغرب</p>
+<input id="search" placeholder="ابحثي عن المنتج الذي تريدينه..." oninput="render()">
 </section>
 
 <div class="categories" id="categories"></div>
@@ -57,7 +56,7 @@ footer strong{color:#e8c99b}
 <footer id="contact">
 <strong>RIFO MARKET</strong>
 <p>للطلب والاستفسار تواصلي معنا عبر واتساب</p>
-<a style="color:#e8c99b" href="https://wa.me/212688974100">اطلبي عبر واتساب</a>
+<a href="https://wa.me/212688974100">اطلبي الآن عبر واتساب</a>
 <p>شكراً على ثقتكم بنا ❤️</p>
 </footer>
 
@@ -66,11 +65,11 @@ const groups=[
 ["الكريمات والترطيب",[
 "كريم مرطب للوجه","سيروم حمض الهيالورونيك","كريم الألوفيرا","كريم اليدين","كريم الليل","كريم النهار","كريم محيط العين","كريم الجسم المغذي","لوشن الجسم","كريم القدمين","كريم للبشرة الجافة","كريم للبشرة الدهنية","سيروم فيتامين سي","قناع الوجه","كريم إصلاح البشرة"]],
 ["مزيلات العرق",[
-"مزيل عرق بالصبار","مزيل عرق بالشوفان","مزيل عرق للحماية","مزيل عرق للرجال","مزيل عرق لطيف","مزيل عرق للبشرة الحساسة","مزيل عرق منعش","مزيل عرق بدون رائحة","مزيل عرق بخاخ","مزيل عرق رول أون","مزيل عرق حماية طويلة","مزيل عرق يومي","مزيل عرق منعش للجسم","مزيل عرق مضاد للتعرق","مزيل عرق ناعم"]],
+"مزيل عرق بالصبار","مزيل عرق بالشوفان","مزيل عرق للحماية","مزيل عرق للرجال","مزيل عرق لطيف","مزيل عرق للبشرة الحساسة","مزيل عرق منعش","مزيل عرق بدون رائحة","مزيل عرق بخاخ","مزيل عرق رول","مزيل عرق حماية طويلة","مزيل عرق يومي","مزيل عرق منعش للجسم","مزيل عرق مضاد للتعرق","مزيل عرق ناعم"]],
 ["المكياج",[
 "كريم أساس مطفي","كريم أساس مرطب","خافي العيوب","بودرة مضغوطة","بودرة شفافة","ماسكارا سوداء","ماسكارا بنية","أحمر شفاه بلون طبيعي","أحمر شفاه وردي","ملمع الشفاه","ظلال العيون","أحمر الخدود","مضيء الوجه","قلم تحديد العيون","قاعدة المكياج"]],
 ["الحماية من الشمس",[
-"واقي الشمس بعامل 50","واقي الشمس للوجه","واقي الشمس للجسم","واقي الشمس للأطفال","واقي الشمس بعامل 30","واقي الشمس للبشرة الحساسة","واقي الشمس الملون","كريم بعد الشمس","بخاخ واقي الشمس","واقي الشمس المقاوم للماء","واقي الشمس الشفاف","حليب واقي الشمس","واقي الشمس اليومي","واقي الشمس بعامل 20","بلسم الشفاه الواقي"]],
+"واقي الشمس بدرجة 50","واقي الشمس للوجه","واقي الشمس للجسم","واقي الشمس للأطفال","واقي الشمس بدرجة 30","واقي الشمس للبشرة الحساسة","واقي الشمس الملون","كريم بعد الشمس","بخاخ واقي الشمس","واقي الشمس المقاوم للماء","واقي الشمس الشفاف","حليب واقي الشمس","واقي الشمس اليومي","واقي الشمس بدرجة 20","بلسم الشفاه الواقي"]],
 ["العطور",[
 "عطر نسائي","عطر رجالي","رذاذ الجسم بالفانيلا","رذاذ الجسم بالزهور","رذاذ الجسم بالفواكه","رذاذ الجسم بالخوخ","ماء كولونيا منعش","عطر زهري","عطر بالفانيلا","عطر شرقي","عطر يومي نسائي","عطر يومي رجالي","عطر ناعم","عطر منعش","ماء معطر للجسم"]],
 ["الاستحمام",[
@@ -108,10 +107,9 @@ let q=document.getElementById("search").value.trim();
 let list=products.filter(p=>(active==="الكل"||p.category===active)&&p.name.includes(q));
 document.getElementById("products").innerHTML=list.map(p=>{
 let message=encodeURIComponent("السلام عليكم، أريد طلب "+p.name+" بثمن "+p.price+" درهم");
+let image="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400";
 return `<article class="card">
-<div class="photo">
-<img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=400" alt="صورة توضيحية للمنتج" loading="lazy">
-</div>
+<div class="photo"><img src="${image}" alt="صورة توضيحية للمنتج"></div>
 <h3>${p.name}</h3>
 <p class="price">${p.price} درهم</p>
 <a href="https://wa.me/212688974100?text=${message}">اطلبي الآن</a>
@@ -123,3 +121,5 @@ render();
 </script>
 </body>
 </html>
+
+
