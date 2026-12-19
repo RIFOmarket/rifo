@@ -1,40 +1,26 @@
 
-
 const productImages = {
   "مزيل عرق بالصبار":
-    "https://prod-mercadona.imgix.net/images/b10cf9b5ac6ad981835f796e7dcc415b.jpg?fit=crop&h=300&w=300",
-
-  "جل الاستحمام المنعش":
-    "https://prod-mercadona.imgix.net/images/2fcd80aa4cef88c104447756eb38f310.jpg?fit=crop&h=300&w=300"
+  "https://prod-mercadona.imgix.net/images/ef64fa05126e4180bbe71c84462f6245.jpeg?fit=crop&h=300&w=300"
 };
 
 function render(){
   let q=document.getElementById("search").value.trim();
-
   let list=products.filter(p=>
-    (active==="الكل"||p.category===active) &&
-    p.name.includes(q)
+    (active==="الكل"||p.category===active)&&p.name.includes(q)
   );
 
   document.getElementById("products").innerHTML=list.map(p=>{
-    let message=encodeURIComponent(
-      "السلام عليكم، أريد طلب "+p.name+" بثمن "+p.price+" درهم"
-    );
-
+    let message=encodeURIComponent("السلام عليكم، أريد طلب "+p.name+" بثمن "+p.price+" درهم");
     let image=productImages[p.name];
 
     return `<article class="card">
       <div class="photo">
-        ${image
-          ? `<img src="${image}" alt="${p.name}">`
-          : `<span>الصورة قريباً</span>`
-        }
+        ${image ? `<img src="${image}" alt="${p.name}">` : "الصورة قريباً"}
       </div>
       <h3>${p.name}</h3>
       <p class="price">${p.price} درهم</p>
-      <a href="https://wa.me/212688974100?text=${message}">
-        اطلبي الآن
-      </a>
+      <a href="https://wa.me/212688974100?text=${message}">اطلبي الآن</a>
     </article>`;
   }).join("");
 }
