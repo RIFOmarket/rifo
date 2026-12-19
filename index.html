@@ -1,32 +1,140 @@
+
 <!doctype html>
-<html lang="ar">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RIFO MARKET</title>
 <style>
 :root{--pink:#f6dce8;--deep:#171317;--gold:#b99555;--cream:#fffafc}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--deep)}
-header{background:var(--deep);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
-.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:2px;color:#f2d7e4}nav a{color:white;text-decoration:none;margin:0 8px;font-size:14px}
-.hero{padding:70px 7%;text-align:center;background:linear-gradient(135deg,#f8e7ef,#fff9fb)}
-.hero h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,68px);margin:0 0 12px;letter-spacing:3px}
-.hero p{font-size:18px;line-height:1.7}.gold{color:#9b7537}
-.btn{display:inline-block;background:var(--deep);color:white;padding:14px 24px;border-radius:3px;text-decoration:none;margin-top:14px}
-section{padding:42px 7%;text-align:center}h2{font-family:Georgia,serif;letter-spacing:1px}
-.categories{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:14px;margin-top:24px}
-.cat{background:white;border:1px solid #ead9e1;padding:28px 12px;border-radius:8px;font-size:17px}
-.note{color:#6e6268;line-height:1.7}.footer{background:var(--deep);color:#eee;padding:24px;text-align:center;font-size:13px}
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:var(--cream);color:var(--deep)}
+header{background:var(--deep);color:white;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.logo{font-family:Georgia,serif;font-size:27px;letter-spacing:2px;color:#f2d7e4}
+nav a{color:white;text-decoration:none;margin:0 7px;font-size:13px}
+.hero{padding:60px 7%;text-align:center;background:linear-gradient(135deg,#f8e7ef,#fff9fb)}
+.hero h1{font-family:Georgia,serif;font-size:clamp(38px,8vw,65px);margin:8px}
+.hero p{line-height:1.8}
+.gold{color:#9b7537}
+.btn{display:inline-block;background:var(--deep);color:white;padding:12px 20px;border-radius:4px;text-decoration:none;margin:8px}
+section{padding:35px 6%;text-align:center}
+h2{font-family:Georgia,serif}
+.categories,.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:13px;margin-top:22px}
+.cat,.product{background:white;border:1px solid #ead9e1;border-radius:9px;padding:16px}
+.cat{font-size:16px}
+.product .emoji{font-size:38px;margin:8px}
+.product h3{font-size:15px;min-height:38px}
+.price{color:#9b7537;font-weight:bold;font-size:18px}
+.old{color:#888;font-size:12px}
+.product a{display:block;background:var(--deep);color:white;text-decoration:none;padding:10px;margin-top:10px;border-radius:4px;font-size:13px}
+.note{color:#6e6268;line-height:1.8}
+.footer{background:var(--deep);color:white;padding:24px;text-align:center;font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="logo">RIFO MARKET</div><nav><a href="#categories">الأقسام</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></nav></header>
-<main>
-<div class="hero"><p class="gold">ÉLÉGANCE • STYLE • BEAUTÉ</p><h1>RIFO MARKET</h1><p>اختاري ستايلك واكتشفي منتجات مميزة من إسبانيا إلى المغرب.</p><a class="btn" href="https://wa.me/212688974100?text=Salam%2C%20bghit%20n3ref%20les%20produits%20dyalkom">اطلبي عبر WhatsApp</a></div>
-<section id="categories"><h2>اكتشفي مجموعتنا</h2><p class="note">منتجات متنوعة، اختيارات أنيقة، وأثمنة مناسبة.</p><div class="categories">
-<div class="cat">👜<br>الحقائب والإكسسوارات</div><div class="cat">💄<br>الجمال والعناية</div><div class="cat">👗<br>الملابس</div><div class="cat">👟<br>الأحذية</div><div class="cat">✨<br>العطور</div><div class="cat">🎁<br>منتجات متنوعة</div>
-</div></section>
-<section id="about"><h2>من نحن</h2><p class="note">RIFO MARKET متجر لاكتشاف منتجات مختارة من إسبانيا، مع إمكانية الطلب والتواصل مباشرة عبر واتساب. سيتم إضافة صور المنتجات والتفاصيل قريباً.</p></section>
-<section id="contact"><h2>للطلب والاستفسار</h2><p class="note">تواصلي معنا عبر واتساب لطلب المنتجات ومعرفة التوفر والتوصيل.</p><a class="btn" href="https://wa.me/212688974100">تواصلي معنا</a></section>
-</main><footer class="footer">© RIFO MARKET</footer>
-</body></html>
+<header>
+<div class="logo">RIFO MARKET</div>
+<nav>
+<a href="#categories">الأقسام</a>
+<a href="#products">المنتجات</a>
+<a href="#about">من نحن</a>
+</nav>
+</header>
+
+<div class="hero">
+<p class="gold">ÉLÉGANCE • STYLE • BEAUTÉ</p>
+<h1>RIFO MARKET</h1>
+<p>منتجات مختارة من إسبانيا إلى المغرب 🇪🇸 🇲🇦</p>
+<a class="btn" href="#products">اكتشفي المنتجات</a>
+</div>
+
+<section id="categories">
+<h2>تسوقي حسب الأقسام</h2>
+<div class="categories">
+<a class="cat" href="#cremes">🧴 الكريمات</a>
+<a class="cat" href="#deodorants">🌸 مزيلات العرق</a>
+<a class="cat" href="#makeup">💄 الماكياج</a>
+<a class="cat" href="#sun">☀️ الحماية من الشمس</a>
+<a class="cat" href="#perfumes">✨ العطور</a>
+<a class="cat" href="#shower">🫧 جل الاستحمام</a>
+<a class="cat" href="#shampoo">🧖‍♀️ الشامبو</a>
+<a class="cat" href="#intimate">🌷 العناية الحميمة</a>
+</div>
+</section>
+
+<section id="products">
+<h2>منتجاتنا</h2>
+<p class="note">اختاري المنتج واضغطي على الطلب عبر WhatsApp.</p>
+
+<h2 id="cremes">🧴 الكريمات والترطيب</h2>
+<div class="products">
+<div class="product"><div class="emoji">🧴</div><h3>Loción corporal Calm Deliplus</h3><p class="old">الثمن بإسبانيا: 2.30€</p><p class="price">45 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Locion%20Calm">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🧴</div><h3>Crema corporal Nivea</h3><p class="old">الثمن بإسبانيا: 4.50€</p><p class="price">69 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Crema%20Nivea">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🧴</div><h3>Crema de manos Deliplus</h3><p class="old">الثمن بإسبانيا: 1.00€</p><p class="price">31 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Crema%20de%20manos">اطلبي الآن</a></div>
+</div>
+
+<h2 id="deodorants">🌸 مزيلات العرق</h2>
+<div class="products">
+<div class="product"><div class="emoji">🌸</div><h3>Desodorante Aloe Deliplus</h3><p class="old">1.65€</p><p class="price">38 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Desodorante%20Aloe">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🌸</div><h3>Desodorante Rexona</h3><p class="old">2.25€</p><p class="price">44 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Rexona">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🌸</div><h3>Desodorante Dove</h3><p class="old">3.40€</p><p class="price">57 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Dove">اطلبي الآن</a></div>
+</div>
+
+<h2 id="makeup">💄 الماكياج</h2>
+<div class="products">
+<div class="product"><div class="emoji">💄</div><h3>Maquillaje fluido Long Lasting</h3><p class="old">6.50€</p><p class="price">91 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Maquillaje%20Long%20Lasting">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">💋</div><h3>Corrector Mate Stick Deliplus</h3><p class="old">4.25€</p><p class="price">66 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Corrector%20Mate">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">💋</div><h3>Brillo labios Volumizer</h3><p class="old">5.00€</p><p class="price">74 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Volumizer%20Gloss">اطلبي الآن</a></div>
+</div>
+
+<h2 id="sun">☀️ الحماية من الشمس</h2>
+<div class="products">
+<div class="product"><div class="emoji">☀️</div><h3>Protector solar facial FPS 50+</h3><p class="old">7.00€</p><p class="price">96 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Protector%20solar%20facial">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">☀️</div><h3>Protector solar Sun Med FPS 50+</h3><p class="old">7.50€</p><p class="price">102 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Sun%20Med">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">💋</div><h3>Protector labial FPS 30</h3><p class="old">1.65€</p><p class="price">38 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Protector%20labial">اطلبي الآن</a></div>
+</div>
+
+<h2 id="perfumes">✨ العطور</h2>
+<div class="products">
+<div class="product"><div class="emoji">🌺</div><h3>Agua de colonia Citrus Classic</h3><p class="old">2.50€</p><p class="price">47 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Citrus%20Classic">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🌸</div><h3>Fragancia Mist Pistacho Cream</h3><p class="old">3.90€</p><p class="price">62 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Pistacho%20Cream">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">✨</div><h3>Eau de parfum Como Tú</h3><p class="old">8.00€</p><p class="price">107 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Eau%20de%20parfum">اطلبي الآن</a></div>
+</div>
+
+<h2 id="shower">🫧 جل الاستحمام</h2>
+<div class="products">
+<div class="product"><div class="emoji">🫧</div><h3>Gel de baño Frescor Deliplus</h3><p class="old">0.95€</p><p class="price">30 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Gel%20Frescor">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🫧</div><h3>Gel de baño Frutal Deliplus</h3><p class="old">1.30€</p><p class="price">34 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Gel%20Frutal">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🫧</div><h3>Gel de baño Lactovit</h3><p class="old">2.95€</p><p class="price">52 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Gel%20Lactovit">اطلبي الآن</a></div>
+</div>
+
+<h2 id="shampoo">🧖‍♀️ الشامبو</h2>
+<div class="products">
+<div class="product"><div class="emoji">🧴</div><h3>Champú Protección y Brillo</h3><p class="old">1.35€</p><p class="price">35 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Champu%20Proteccion">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🧴</div><h3>Champú Curl Perfect</h3><p class="old">1.90€</p><p class="price">41 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Curl%20Perfect">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🧴</div><h3>Champú Silver Blond</h3><p class="old">2.75€</p><p class="price">50 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Silver%20Blond">اطلبي الآن</a></div>
+</div>
+
+<h2 id="intimate">🌷 العناية الحميمة</h2>
+<div class="products">
+<div class="product"><div class="emoji">🌷</div><h3>Gel de higiene íntima Deliplus</h3><p class="old">1.30€</p><p class="price">34 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Gel%20higiene%20intima">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🌷</div><h3>Gel íntimo hidratante Deliplus</h3><p class="old">2.25€</p><p class="price">44 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Gel%20intimo%20hidratante">اطلبي الآن</a></div>
+<div class="product"><div class="emoji">🌷</div><h3>Toallitas íntimas Deliplus</h3><p class="old">1.30€</p><p class="price">34 DH</p><a href="https://wa.me/212688974100?text=Salam%20bghit%20Toallitas%20intimas">اطلبي الآن</a></div>
+</div>
+<p class="note">للاستفسار عن كريمات العناية الحميمة والمنتجات الأخرى، تواصلي معنا لمعرفة التوفر.</p>
+</section>
+
+<section id="about">
+<h2>من نحن</h2>
+<p class="note">RIFO MARKET متجر لاكتشاف منتجات مختارة من إسبانيا إلى المغرب. الطلب والتأكيد مباشرة عبر WhatsApp.</p>
+</section>
+
+<section>
+<h2>للطلب والاستفسار</h2>
+<a class="btn" href="https://wa.me/212688974100">تواصلي معنا عبر WhatsApp</a>
+<p class="note">التوفر والثمن النهائي يتم تأكيدهما قبل الطلب.</p>
+</section>
+
+<footer class="footer">© RIFO MARKET</footer>
+</body>
+</html>
